@@ -10,6 +10,13 @@ Standardise files with files in sous-chefs/repo-management
 * Modernize supported platforms and align Kitchen and CI with the current matrix
 * Add `LIMITATIONS.md`, resource documentation, test cookbook recipes, and resource-focused ChefSpec/InSpec coverage
 
+## [3.0.1](https://github.com/sous-chefs/ossec/compare/v3.0.0...v3.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([800c8c2](https://github.com/sous-chefs/ossec/commit/800c8c2a08fe3610ca8320aa4d0ba7763a1cf4bb))
+
 ## [3.0.0](https://github.com/sous-chefs/ossec/compare/v2.0.18...v3.0.0) (2026-04-20)
 
 
